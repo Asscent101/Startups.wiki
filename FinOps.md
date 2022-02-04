@@ -8,7 +8,7 @@ I believe that new European FinOps providers have an opportunity to provide fast
 
 ## **Market Stats**
 
-Globally, [40% of survey respondents](https://www.hashicorp.com/blog/cloud-budgets-busted-almost-40-overspent-last-year) report cloud overspending relative to budgets, and FinOps companies to see [10-40% efficiency gain](https://betterprogramming.pub/devops-noops-finops-64e0df91bcb8) with the usage of new services. Similarly, Gartner estimates cloud spending will reach [close to $500bn](https://www.statista.com/statistics/273818/global-revenue-generated-with-cloud-computing-since-2009/) in 2022, up from $332bn in 2021. 
+Globally, [40% of survey respondents](https://www.hashicorp.com/blog/cloud-budgets-busted-almost-40-overspent-last-year) report cloud overspending relative to budgets, and FinOps companies to see [10-40% efficiency gain](https://betterprogramming.pub/devops-noops-finops-64e0df91bcb8) with the usage of new services. Similarly, Gartner estimates cloud spending will reach [close to $500bn](https://www.statista.com/statistics/273818/global-revenue-generated-with-cloud-computing-since-2009/) in 2022, up from $396bn in 2021. 
 
 Even today, companies are struggling with configuring the cloud. [+50% of companies spend between 1-50m](https://data.finops.org/) on cloud per year, but 44% consider themselves only getting started with the basics of understanding their cloud management, according to the FinOps Foundation.
 
