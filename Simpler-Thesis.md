@@ -7,7 +7,7 @@ EQT Ventures should meet Simpler.so a one-year-old UK/Greece-based company in th
 Simpler.so is building the first European-based one-click checkout service competing directly against Bolt and Fast based in the US that have so far not expanded without challenges. Adyen and Stripe, on the other hand, are primarily operating in adjacent businesses without enough incentive. 
 
 ## **Problem**
-According to Simpler, it takes the average consumer [22 clicks to checkout](https://sifted.eu/articles/simpler-bolt-one-click-checkout/) on ecommerce stores
+According to Simpler, it takes the average consumer [22 clicks to reach checkout](https://sifted.eu/articles/simpler-bolt-one-click-checkout/) on ecommerce stores
 
 ## **Product**
 * Core USP is to pre-fill card and shipping details at checkout for customers across each merchant regardless of the platform 
