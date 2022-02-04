@@ -11,36 +11,36 @@ Globally, 85% of survey respondents report cloud overspending relative to budget
 
 Even today, companies are struggling with configuring the cloud. +50% of companies spend between 1-50m on cloud per year, but 44% consider themselves only getting started with the basics of understanding their cloud management, according to the FinOps Foundation.
 
-**Incumbents in the space include: **
-• Cloud providers: AWS Cost Explorer, Azure Cost management
-• Consultants: Accenture, Deloitte (process-focused) 
-• Europe 3rd party:
-	◦ Public: SoftwareONE, Crayon
-	◦ Private: Ivalua
-• US 3rd party:
-	◦ Public: Insight Enterprises, CWD, VMWare
-	◦ Private: Apptio
+**Incumbents in the space include:**
+* Cloud providers: AWS Cost Explorer, Azure Cost management
+* Consultants: Accenture, Deloitte (process-focused) 
+* Europe 3rd party:
+  * Public: SoftwareONE, Crayon
+	* Private: Ivalua
+* US 3rd party:
+	* Public: Insight Enterprises, CWD, VMWare
+	* Private: Apptio
 
 **Identified FinOps Start-Ups in Europe:**
-• Sequence (UK) pre-seed
-	◦ Founding team from Onfido
-• Finout (IA) seed
-	◦ Israeli tech-heavy team
-• Cycloid (FR) seed 
-	◦ +20 SME B2B customers since founding in 2015
+* Sequence (UK) pre-seed
+	* Founding team from Onfido
+* Finout (IA) seed
+	* Israeli tech-heavy team
+* Cycloid (FR) seed 
+	* +20 SME B2B customers since founding in 2015
 
 **Financials:**
-• Monthly SaaS subscription service estimated at a single-digit percentage fee of cloud expenditures, but can vary according to the type of FinOps provider (consultants versus platforms)
+* Monthly SaaS subscription service estimated at a single-digit percentage fee of cloud expenditures, but can vary according to the type of FinOps provider (consultants versus platforms)
 
 **Type of Customers:**
-• Apptio serves corporations like Fannie Mae, Bank of America and U.S. Steel
-• Cycloid serves SMEs like Hotel Spider with less than 50 employees 
+* Apptio serves corporations like Fannie Mae, Bank of America and U.S. Steel
+* Cycloid serves SMEs like Hotel Spider with less than 50 employees 
 	◦ Ideal customer segment for new FinOps providers
 
 **Product:**
-• Access a singular platform that tracks cloud usage, billing, track performance real-time more accessible to non-technical stakeholders and can integrate with all cloud providers and analytics applications 
+* Access a singular platform that tracks cloud usage, billing, track performance real-time more accessible to non-technical stakeholders and can integrate with all cloud providers and analytics applications 
 
 **Risk:**
-• Adoption of cloud spending and technologies will be prolonged 
-• Organisations build in-house data analytics solutions
-• Existing consulting service providers start building software to compete with new entrants 
+* Adoption of cloud spending and technologies will be prolonged 
+* Organisations build in-house data analytics solutions
+* Existing consulting service providers start building software to compete with new entrants 
